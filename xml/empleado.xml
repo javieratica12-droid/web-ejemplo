@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<empleados>
+    <empleado id="101">
+        <nombre>Juan Pérez</nombre>
+        <edad>30</edad>
+        <departamento>Desarrollo</departamento>
+        <cargo>Ingeniero de Software</cargo>
+    </empleado>
+
+
+<empleado id="102">
+    <nombre>María López</nombre>
+    <edad>28</edad>
+    <departamento>Marketing</departamento>
+    <cargo>Especialista en Marketing Digital</cargo>
+    </empleado>
+</empleados>

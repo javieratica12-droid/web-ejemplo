@@ -1,0 +1,45 @@
+hardwareCatalog{
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+item{
+    display: table-row;
+    background-color: #ffffff
+}
+
+item::before,tipo,marca,modelo,especificaciones{
+    display: table-cell;
+    padding:10px;
+    border:1px solid #cccccc;
+    text-align: left;
+}
+
+item::before{
+    content: attr(id);
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: center;
+    width:50px;
+}
+
+item:nth-child(even){
+    background-color: #f9f9f9;
+}
+
+tipo{
+    color:blue;
+}
+marca{
+    color:green;
+
+}
+modelo{
+    color:purple;
+}
+especificaciones{
+    font-style: italic;
+}

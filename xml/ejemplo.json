@@ -1,0 +1,17 @@
+{
+    "empleados": [
+        {   "id":101,
+            "nombre": "Juan Pérez",
+            "edad": 30,
+            "departamento": "Ventas",
+            "cargo": "Ingeniero de software"
+        },
+        {   "id":102,
+            "nombre": "María García",
+            "edad": 28,
+            "departamento": "Marketing",
+            "cargo": "Esopecialista en Marketing Digital"
+        }
+    ]
+}
+    

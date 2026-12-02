@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mensaje>
+    
+    <remite 
+        nombre="Juan Pérez"
+        email="juan@gmail.com">
+    </remite>
+    <parrafo>
+        <Felicidades_por_tu_ascenso>
+
+        </Felicidades_por_tu_ascenso>
+    </parrafo>
+    <comentario>Hola,esto es un comentario</comentario>
+    
+   </mensaje>
+   
